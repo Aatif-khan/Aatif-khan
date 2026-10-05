@@ -1,18 +1,123 @@
-# 💫 About Me:
-I’m a passionate Frontend Developer with strong expertise in Angular and Next.js, focused on building high-performance, user-friendly web applications. I enjoy turning complex requirements into clean, scalable, and visually engaging solutions.<br><br>With hands-on experience across admin panels, progressive web apps (PWAs), and full-scale web platforms, I’ve worked on projects ranging from construction management systems to healthcare portals and e-commerce applications. I specialize in integrating APIs, implementing secure payment gateways, and optimizing applications for performance and SEO.<br><br>I’ve also built real-time features like notifications and live updates using technologies such as Socket.IO, and I have experience deploying cross-platform applications on both Android and iOS. My work emphasizes efficiency, usability, and modern UI design, leveraging tools like Tailwind CSS to create responsive and polished interfaces.<br><br>Over the years, I’ve contributed to developing employee management systems, social platforms with dynamic content, and feature-rich dashboards that improve business operations and user engagement.<br><br>Currently, I’m working as an Angular Developer at GTC Software, continuing to expand my expertise in modern frontend development and scalable architecture.
+# 👋 Hi, I'm Aatifkhan Pathan
 
+### Senior Frontend Engineer | Angular Developer
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/aatif-khan-pathan) 
+I'm a frontend engineer with 6+ years of experience building scalable web applications with a strong focus on **Angular, TypeScript, RxJS, and modern frontend architecture**.
 
-# 💻 Tech Stack:
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Angular](https://img.shields.io/badge/angular-%23DD0031.svg?style=for-the-badge&logo=angular&logoColor=white) ![Angular.js](https://img.shields.io/badge/angular.js-%23E23237.svg?style=for-the-badge&logo=angularjs&logoColor=white) ![jQuery](https://img.shields.io/badge/jquery-%230769AD.svg?style=for-the-badge&logo=jquery&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white) ![React Hook Form](https://img.shields.io/badge/React%20Hook%20Form-%23EC5990.svg?style=for-the-badge&logo=reacthookform&logoColor=white) ![RxJS](https://img.shields.io/badge/rxjs-%23B7178C.svg?style=for-the-badge&logo=reactivex&logoColor=white) ![Socket.io](https://img.shields.io/badge/Socket.io-black?style=for-the-badge&logo=socket.io&badgeColor=010101) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Bitbucket](https://img.shields.io/badge/bitbucket-%230047B3.svg?style=for-the-badge&logo=bitbucket&logoColor=white) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=Aatif-khan&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=Aatif-khan&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=Aatif-khan&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+I enjoy turning complex business requirements into clean, responsive, maintainable, and user-friendly interfaces.
 
 ---
-[![](https://komarev.com/ghpvc/?username=Aatif-khan&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## 🛠️ Tech Stack
+
+### Frontend
+- Angular
+- TypeScript
+- JavaScript
+- RxJS
+- Next.js
+- React
+- HTML5 / CSS3 / SCSS
+- Tailwind CSS
+- Angular Material
+- PrimeNG
+- Bootstrap
+
+### Application Development
+- REST API Integration
+- JWT Authentication
+- Reactive Forms
+- Route Guards & Permissions
+- WebSockets
+- Socket.IO
+- STOMP / SockJS
+- Progressive Web Apps (PWA)
+- Responsive UI
+- Performance Optimization
+
+### Tools & Libraries
+- Git / GitHub / GitLab
+- Angular CDK
+- BPMN.js
+- Cytoscape.js
+- Chart.js
+- npm
+
+---
+
+## 🚀 What I Build
+
+- Enterprise web applications
+- SaaS dashboards and admin panels
+- Data-driven interfaces
+- Workflow and business-process applications
+- Real-time web applications
+- Progressive Web Apps
+- API-integrated frontend applications
+- Complex forms, filtering, search, and data-management interfaces
+- Reusable and scalable Angular components
+
+---
+
+## 🌟 Featured Project
+
+### 💰 CashLoom — Personal Expense Tracker
+
+A personal expense tracking PWA built to manage everyday finances with a clean and responsive interface.
+
+**Highlights:**
+- Expense and income tracking
+- Budgets and recurring transactions
+- Daily, weekly, monthly, and yearly reports
+- Date-range filtering
+- Charts and data visualization
+- CSV export
+- Local data persistence
+- Responsive PWA experience
+- Dark mode
+
+**Built with:** Next.js, TypeScript, Tailwind CSS, and browser-based local storage.
+
+---
+
+## 💡 Areas I Enjoy Working On
+
+- Angular application architecture
+- Reusable component design
+- Reactive state management
+- Complex data-driven UI
+- REST API integration
+- Real-time communication
+- Workflow interfaces
+- Performance optimization
+- Responsive and accessible frontend development
+- Frontend modernization
+
+---
+
+## 📌 Currently Focused On
+
+- Building high-quality Angular applications
+- Improving frontend architecture and maintainability
+- Creating practical projects that solve real-world problems
+- Exploring modern web technologies
+- Strengthening my open-source and personal project portfolio
+
+---
+
+## 🤝 Let's Connect
+
+- 💼 **LinkedIn:** [Aatifkhan Pathan](https://www.linkedin.com/in/aatif-khan-pathan/)
+- 🌐 **Portfolio:** [aatif-khan.vercel.app](https://aatif-khan.vercel.app/)
+- 📧 **Email:** pathanaatif6@gmail.com
+- 📍 **Location:** Ahmedabad, India
+
+---
+
+### ⚡ A little about how I work
+
+I like building frontend applications that are **clean, scalable, responsive, and easy to maintain**.
+
+My focus is not just on making a UI work, but on creating a solid frontend structure that can grow with the product.
+
+> **Build it clean. Keep it scalable. Make it useful.**
