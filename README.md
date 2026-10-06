@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Aatifkhan Pathan
 
-### Senior Frontend Engineer | Angular Developer
+### Frontend Engineer | Angular Developer
 
 I'm a frontend engineer with 6+ years of experience building scalable web applications with a strong focus on **Angular, TypeScript, RxJS, and modern frontend architecture**.
 
